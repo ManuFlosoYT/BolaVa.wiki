@@ -1,0 +1,1 @@
+¡Bienvenido a la Wiki de ¡Bola Va! aquí podrás ver información sobre el juego!
